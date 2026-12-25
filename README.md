@@ -1,7 +1,7 @@
 ![1337rokudenashi](https://raw.githubusercontent.com/1337rokudenashi/1337rokudenashi/refs/heads/main/Sugarless-GiRL.png)
 
 # About Me:
-An experienced offensive security specialist with a background as a Security Researcher and Security Engineer. Skilled in offensive security tools such as Osmedeus, Nuclei, and Burp Suite, which are actively used in security testing, also skilled with Wazuh XDR/SIEM and Suricata IDS/IPS, which are actively used in security monitoring, as well as in manual threat hunting to uncover exploitable threats, and experienced in orchestrating offensive security workflows and architecting Security as a Service (SECaaS).
+A security researcher · security engineer. I help organizations anticipate and respond to security threats. Product security, threat hunting, and bug bounty. Wazuh XDR/SIEM, Burp Suite, and Burp MCP. Pi agent harness with YAML-configured targets and scopes, methodology, vulnerability taxonomy, and PoC writeups.
 
 # Stack:
 ![Bash](https://img.shields.io/badge/bash-%2523121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%2523121011.svg?style=for-the-badge&logo=linux&logoColor=white) ![Burp Suite](https://img.shields.io/badge/burp%20suite-%2523121011.svg?style=for-the-badge&logo=burpsuite&logoColor=white) ![Wazuh XDR/SIEM](https://img.shields.io/badge/w.%20%20wazuh%20xdr/siem-%2523121011.svg?style=for-the-badge&logo=w.%20%20wazuh%20xdr/siem&logoColor=white) ![Ollama](https://img.shields.io/badge/ollama-%2523121011.svg?style=for-the-badge&logo=ollama&logoColor=white)
@@ -31,4 +31,4 @@ An experienced offensive security specialist with a background as a Security Res
 - [Accelerate Your IT Career](https://github.com/1337rokudenashi/1337rokudenashi/blob/main/Accelerate%20Your%20IT%20Career.pdf)
 > Participated in cybersecurity specialist training at Course-Net Indonesia, EC-Council aligned, expert-led. Skilled in tackling security threats.
 
-A Security Researcher and Security Engineer, I turn offensive security skills to help organizations anticipate and respond to security threats.
+Sugarless-GiRL writer. Always happy to relax with SoL アニメ, music, tea, and chocolate.
